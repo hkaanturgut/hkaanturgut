@@ -121,10 +121,10 @@ def render_svg(fleet, s):
                f'<tspan class="c" fill="{C}">█</tspan></text>')
     h = cy + 26
     css = ("text{font:15px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}"
-           ".l,.g{opacity:0;animation:in .35s ease-out forwards}"
+           ".l,.g{animation:in .35s ease-out backwards}"
            ".p{opacity:1;animation:pulse 1.6s ease-in-out infinite}"
            ".c{animation:blink 1s steps(1) infinite}"
-           "@keyframes in{to{opacity:1}}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}"
+           "@keyframes in{from{opacity:0}}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}"
            "@keyframes blink{50%{opacity:0}}")
     head = (f'<rect width="860" height="{h}" rx="12" fill="#0b1120" stroke="#1e293b"/>'
             '<circle cx="22" cy="20" r="6" fill="#f87171"/>'
