@@ -32,8 +32,8 @@ Pick a role, then hit **Submit new issue**. A GitHub Action boots your agent, ad
 </p>
 
 <!-- FLEET:START -->
-**1** agents deployed · most wanted role: **coder** (1)<br/>
-<a href="https://github.com/hkaanturgut" title="@hkaanturgut · coder"><img src="https://github.com/hkaanturgut.png?size=64" width="36" height="36"/></a>
+**1** agents deployed · most wanted role: **planner** (1)<br/>
+<a href="https://github.com/hkaanturgut" title="@hkaanturgut · planner"><img src="https://github.com/hkaanturgut.png?size=64" width="36" height="36"/></a>
 <!-- FLEET:END -->
 
 ## 🧠 What I do
