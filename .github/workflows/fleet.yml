@@ -1,0 +1,60 @@
+name: Agent Fleet
+
+on:
+  issues:
+    types: [opened]
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: fleet
+  cancel-in-progress: false
+
+jobs:
+  fleet:
+    if: github.event_name != 'issues' || startsWith(github.event.issue.title, 'deploy|')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - id: run
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          EVENT: ${{ github.event_name }}
+          TITLE: ${{ github.event.issue.title }}
+          LOGIN: ${{ github.event.issue.user.login }}
+        run: |
+          if [ "$EVENT" = "issues" ]; then
+            python scripts/fleet.py deploy "$TITLE" "$LOGIN"
+          else
+            python scripts/fleet.py
+          fi
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || { git commit -m "fleet: update profile"; git pull --rebase; git push; }
+      - name: Reply and close
+        if: github.event_name == 'issues'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ROLE: ${{ steps.run.outputs.role }}
+          LOGIN: ${{ github.event.issue.user.login }}
+          NUM: ${{ github.event.issue.number }}
+          REPO: ${{ github.repository }}
+        run: |
+          if [ -n "$ROLE" ]; then
+            body="🚀 @$LOGIN your **$ROLE** agent is live in the fleet! Your avatar is on [the profile](https://github.com/hkaanturgut) now (give the image cache a minute). Enjoyed it? Follow for more agentic AI builds. Sharing is caring 🙌"
+          else
+            body="🤔 Unknown role. Try one of: planner, coder, reviewer, tester, sre, finops, security (title format: deploy|coder)."
+          fi
+          gh issue comment "$NUM" -R "$REPO" --body "$body"
+          gh issue close "$NUM" -R "$REPO"

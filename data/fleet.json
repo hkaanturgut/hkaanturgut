@@ -1,0 +1,15 @@
+{
+ "agents": [
+  {
+   "user": "hkaanturgut",
+   "role": "coder",
+   "at": "2026-12-12"
+  }
+ ],
+ "stats": {
+  "followers": 99,
+  "repos": 30,
+  "stars": 91,
+  "latest": "claude-platform-as-code"
+ }
+}

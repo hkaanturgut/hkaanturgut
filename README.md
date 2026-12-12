@@ -1,141 +1,91 @@
-<h1 align="center">Hi there 👋, I'm Kaan Turgut</h1>
-<h3 align="center"> Lead DevOps Engineer | Cloud-Native Strategist | Automation Architect | AI Enthusiast</h3>
+<div align="center">
 
----
+# Hi, I'm Kaan 👋
 
-<p align="center">
-  <a href="https://www.youtube.com/@hkaanturgut" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-%23FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/kaanturgut/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://medium.com/@hkaanturgut" target="_blank">
-    <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" />
-  </a>
-</p>
+**Forward Deployed Engineer @ Lenovo · Microsoft AI MVP · Speaker**
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Cloud%20&%20DevOps%20Engineer;Infrastructure%20Automation%20Expert;IaC%20Enthusiast%20with%20Terraform;CI/CD%20and%20Security-First%20Mindset;Always%20Learning%20Always%20Improving&center=true&width=500&height=45">
-</p>
+I help enterprises take AI from demo to production: agentic AI, MCP and enterprise AI,<br/>
+built on a solid base of cloud, DevOps and platform engineering.
 
-## 📺 My YouTube Channel
+[![Website](https://img.shields.io/badge/hkaanturgut.com-0b1120?style=for-the-badge&logo=astro&logoColor=white)](https://hkaanturgut.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hkaanturgut/)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@hkaanturgut)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@hkaanturgut)
+[![Follow](https://img.shields.io/github/followers/hkaanturgut?label=Follow&style=for-the-badge&logo=github&color=24292f)](https://github.com/hkaanturgut?tab=followers)
 
-[![Kaan Turgut YouTube Channel](https://github.com/user-attachments/assets/554ded69-e05b-4055-9d2d-a415d981407d)](https://www.youtube.com/@hkaanturgut)
+<img src="assets/terminal.svg" alt="Live terminal: Kaan's agent status and visitor agent fleet" width="100%"/>
 
+</div>
 
----
+## 🚀 Deploy an agent to my fleet
 
-## 👨‍💻 About Me
-
-- 💼 Lead Cloud DevOps Engineer based in Toronto 🇨🇦  
-- ☁️ Working with **Hyper-scale Cloud Providers**, **Terraform**, **CI/CD**, and **Kubernetes**  
-- 🧠 Exploring **AI for DevOps**, **FinOps**, and **Python development**  
-- 📈 Passionate about solving complex problems 
-- 🎯 2025 Goal: Deliver scalable Cloud environments with the best DevOps practices utilizing AI power
-
----
-
-## 🛠️ Tech Stack
+Pick a role, then hit **Submit new issue**. A GitHub Action boots your agent, adds your avatar below and lights up a new square in the terminal above. Takes about a minute.
 
 <p align="center">
-  <!-- Cloud Platforms -->
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
-
-  <!-- IaC & Configuration Management -->
-  <img src="https://img.shields.io/badge/Terraform-623CE4?style=for-the-badge&logo=terraform&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bicep-519aba?style=for-the-badge&logo=azure&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Ansible-000000?style=for-the-badge&logo=ansible&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Packer-02A8EF?style=for-the-badge&logo=packer&logoColor=white"/>
-
-  <!-- CI/CD & DevOps -->
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white"/>
-
-  <!-- Automation & Scripting -->
-  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/YAML-000000?style=for-the-badge&logo=yaml&logoColor=white"/>
-
-  <!-- Containerization & Orchestration -->
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ArgoCD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white"/>
-
-  <!-- Security & Compliance -->
-  <img src="https://img.shields.io/badge/KeyVault-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Sentinel-3C3C3B?style=for-the-badge&logo=microsoft&logoColor=white"/>
-  <img src="https://img.shields.io/badge/tfsec-000000?style=for-the-badge&logo=tfsec&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Checkov-222222?style=for-the-badge&logo=checkov&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white"/>
-
-  <!-- Monitoring & FinOps -->
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Azure%20Monitor-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FinOps-222222?style=for-the-badge&logo=data&logoColor=white"/>
-
-  <!-- Databases & DataOps -->
-  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MSSQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Azure%20Data%20Factory-00BFFF?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-
-  <!-- AI & ML Engineering -->
-  <img src="https://img.shields.io/badge/Azure%20OpenAI-0078D4?style=for-the-badge&logo=azure&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HuggingFace-FCC624?style=for-the-badge&logo=huggingface&logoColor=black"/>
-  <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-
-  <!-- Productivity Tools -->
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+<a href="https://github.com/hkaanturgut/hkaanturgut/issues/new?body=Just+press+Submit.+The+fleet+bot+does+the+rest.&title=deploy%7Cplanner"><img src="https://img.shields.io/badge/🧭_planner-a78bfa?style=for-the-badge" alt="deploy planner"/></a>
+<a href="https://github.com/hkaanturgut/hkaanturgut/issues/new?body=Just+press+Submit.+The+fleet+bot+does+the+rest.&title=deploy%7Ccoder"><img src="https://img.shields.io/badge/💻_coder-38bdf8?style=for-the-badge" alt="deploy coder"/></a>
+<a href="https://github.com/hkaanturgut/hkaanturgut/issues/new?body=Just+press+Submit.+The+fleet+bot+does+the+rest.&title=deploy%7Creviewer"><img src="https://img.shields.io/badge/🔍_reviewer-f472b6?style=for-the-badge" alt="deploy reviewer"/></a>
+<a href="https://github.com/hkaanturgut/hkaanturgut/issues/new?body=Just+press+Submit.+The+fleet+bot+does+the+rest.&title=deploy%7Ctester"><img src="https://img.shields.io/badge/🧪_tester-facc15?style=for-the-badge" alt="deploy tester"/></a>
+<a href="https://github.com/hkaanturgut/hkaanturgut/issues/new?body=Just+press+Submit.+The+fleet+bot+does+the+rest.&title=deploy%7Csre"><img src="https://img.shields.io/badge/🚨_sre-f87171?style=for-the-badge" alt="deploy sre"/></a>
+<a href="https://github.com/hkaanturgut/hkaanturgut/issues/new?body=Just+press+Submit.+The+fleet+bot+does+the+rest.&title=deploy%7Cfinops"><img src="https://img.shields.io/badge/💰_finops-4ade80?style=for-the-badge" alt="deploy finops"/></a>
+<a href="https://github.com/hkaanturgut/hkaanturgut/issues/new?body=Just+press+Submit.+The+fleet+bot+does+the+rest.&title=deploy%7Csecurity"><img src="https://img.shields.io/badge/🛡️_security-fb923c?style=for-the-badge" alt="deploy security"/></a>
 </p>
 
+<!-- FLEET:START -->
+**1** agents deployed · most wanted role: **coder** (1)<br/>
+<a href="https://github.com/hkaanturgut" title="@hkaanturgut · coder"><img src="https://github.com/hkaanturgut.png?size=64" width="36" height="36"/></a>
+<!-- FLEET:END -->
 
----
+## 🧠 What I do
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=hkaanturgut&limit=5&theme=dark&combine_all_yearly_contributions=true)
+- **Agentic AI in production:** multi-agent systems, MCP servers, evals, guardrails and human-in-the-loop with Microsoft Foundry, Claude, GitHub Copilot and open-source frameworks
+- **Multi-cloud platform engineering:** Azure, AWS, GCP landing zones, Kubernetes, Terraform, identity, governed infrastructure and FinOps
+- **DevOps & AI-assisted delivery:** CI/CD, coding agents, spec-driven development and agentic SDLC
+- **Enterprise modernization:** trusted AI agents on top of existing apps and APIs, without a rewrite
 
----
+## ⭐ Featured projects
 
-## 📊 GitHub Stats
+| Project | What it does |
+|---|---|
+| 🐾 [openclaw-azure-foundry](https://github.com/hkaanturgut/openclaw-azure-foundry) | Open-source CLI that deploys a private AI assistant on Azure. Three commands, zero portal clicks. |
+| 🦞 [openclaw-job-search-agent](https://github.com/hkaanturgut/openclaw-job-search-agent) | You click Apply, the agent does the rest of your job search, 24/7. |
+| 🔌 [zero-to-production-mcp](https://github.com/hkaanturgut/zero-to-production-mcp) | From a plain REST API to an MCP server a security team will approve. |
+| 🏗️ [foundry-fleetwise-agents](https://github.com/hkaanturgut/foundry-fleetwise-agents) | Legacy app → trusted AI agents: Terraform platform, multi-agent workflow, evals, red teaming. |
+| 🪙 [ai-coding-agents-token-optimization](https://github.com/hkaanturgut/ai-coding-agents-token-optimization) | Stop burning tokens: a runbook for Copilot, Claude Code, Cursor and Codex. |
+| 🧱 [claude-platform-as-code](https://github.com/hkaanturgut/claude-platform-as-code) | Claude Platform org and Managed Agents as code with the Anthropic Terraform provider. |
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hkaanturgut&show_icons=true&theme=radical" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hkaanturgut&theme=radical" width="48%" />
-</p>
+## 🎤 Talks & workshops
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hkaanturgut&layout=compact&theme=radical" width="48%" />
-</p>
+25+ sessions since 2024 across Canada, the US and online. Every session ships with public code.
 
----
+| Event | Session | Code |
+|---|---|---|
+| MCP Dev Summit Toronto 2026 | From Zero to Production MCP Server | [repo](https://github.com/hkaanturgut/zero-to-production-mcp) |
+| AI Accelerator, Austin 2026 | Your Legacy App Just Got a Brain: Build, Test and Trust AI Agents | [repo](https://github.com/hkaanturgut/foundry-fleetwise-agents) |
+| AI Accelerator, Austin 2026 | Stop Prompting, Start Specifying with GitHub Spec Kit | [repo](https://github.com/hkaanturgut/spec-kit-fleetwise) |
+| Cloud Summit Toronto 2026 | Beyond a Single Agent | [repo](https://github.com/hkaanturgut/beyond-single-agent) |
+| Build 2026 Recap Toronto | Agent Framework × Foundry Toolkit for VS Code | [repo](https://github.com/hkaanturgut/foundry-toolkit-vscode-demo) |
+| DevOps Toronto | Stop Burning Tokens | [repo](https://github.com/hkaanturgut/ai-coding-agents-token-optimization) |
+| GitHub Copilot Dev Days Toronto 2026 | It's 3am. Prod is down. The agents are already on it. | [repo](https://github.com/hkaanturgut/agent-hq-incident-response) |
+| GitHub Copilot Dev Days Toronto 2026 | From Copilot to Colleagues: an AI DevOps Agent Team | [repo](https://github.com/hkaanturgut/Agentic-Devops-Team-with-GitHub-Copilot) |
+| OpenClaw Toronto Meetup 2026 | I Let AI Apply to Jobs for Me | [repo](https://github.com/hkaanturgut/openclaw-job-search-agent) |
 
-## ✍️ Quote of the Day
+All sessions: [hkaanturgut.com](https://hkaanturgut.com) · Book a talk or team training: [LinkedIn](https://www.linkedin.com/in/hkaanturgut/)
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+## ✍️ Latest writing
 
----
+<!-- BLOG:START -->
+- [Claude Platform as code: an enterprise pipeline with the Anthropic Terraform provider](https://www.hkaanturgut.com/blog/claude-platform-as-code-with-the-anthropic-terraform-provider/)
+- [Claude + Codex + Copilot Fixed a Production Bug at 3AM While I Slept | GitHub Agent HQ](https://www.hkaanturgut.com/blog/claude-codex-copilot-fixed-a-production-bug-at-3am-while-i-slept-github-agent-hq/)
+- [I Built an AI Agent That Applies to Jobs While I Sleep — Here’s Exactly How](https://www.hkaanturgut.com/blog/i-built-an-ai-agent-that-applies-to-jobs-while-i-sleep-here-s-exactly-how/)
+<!-- BLOG:END -->
 
-## 📬 Business Inquiries
+## 🛠️ Toolbox
 
-If you're interested in working with me, collaborating on a project, or discussing DevOps/Cloud/AI consulting opportunities — feel free to reach out!
+<p align="center"><img src="https://skillicons.dev/icons?i=azure,aws,gcp,terraform,kubernetes,docker,githubactions,python,ts,dotnet,bash,linux&perline=12" alt="Toolbox"/></p>
 
-📧 Email: [kaanturgutbusiness@gmail.com](mailto:kaanturgutbusiness@gmail.com)  
-💼 LinkedIn: [linkedin.com/in/kaanturgut](https://www.linkedin.com/in/kaanturgut/)  
+<div align="center">
 
-I look forward to hearing from you! 🚀
+**Sharing is caring.** If something here helped you, ⭐ the repo and [follow](https://github.com/hkaanturgut?tab=followers) for more agentic AI builds.
 
-<!--
-🔥 Don't forget to pin your top projects and update this readme regularly to reflect your current focus and skills.
--->
+</div>

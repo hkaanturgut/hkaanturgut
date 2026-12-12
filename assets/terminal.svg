@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="374" viewBox="0 0 860 374"><style>text{font:15px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}.l,.g{opacity:0;animation:in .35s ease-out forwards}.p{opacity:1;animation:pulse 1.6s ease-in-out infinite}.c{animation:blink 1s steps(1) infinite}@keyframes in{to{opacity:1}}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}@keyframes blink{50%{opacity:0}}</style><rect width="860" height="374" rx="12" fill="#0b1120" stroke="#1e293b"/><circle cx="22" cy="20" r="6" fill="#f87171"/><circle cx="42" cy="20" r="6" fill="#facc15"/><circle cx="62" cy="20" r="6" fill="#4ade80"/><text x="430" y="25" text-anchor="middle" fill="#64748b" style="font-size:13px">kaan@toronto — agent fleet</text>
+<text x="24" y="62" class="l" style="animation-delay:0.35s"><tspan fill="#4ade80">kaan@toronto:~$ </tspan><tspan fill="#e5e7eb">whoami</tspan></text>
+<text x="24" y="87" class="l" style="animation-delay:0.80s"><tspan fill="#38bdf8">Kaan Turgut · Forward Deployed Engineer @ Lenovo · Microsoft AI MVP</tspan></text>
+<text x="24" y="112" class="l" style="animation-delay:1.25s"><tspan fill="#4ade80">kaan@toronto:~$ </tspan><tspan fill="#e5e7eb">agent status --live</tspan></text>
+<text x="24" y="137" class="l" style="animation-delay:1.70s"><tspan fill="#4ade80">✔ mission   </tspan><tspan fill="#e5e7eb">take AI from demo to production</tspan></text>
+<text x="24" y="162" class="l" style="animation-delay:2.15s"><tspan fill="#4ade80">✔ builds    </tspan><tspan fill="#e5e7eb">agents · MCP · Foundry · Claude · Copilot · Terraform</tspan></text>
+<text x="24" y="187" class="l" style="animation-delay:2.60s"><tspan fill="#4ade80">✔ stage     </tspan><tspan fill="#e5e7eb">25+ talks &amp; workshops · every session ships with code</tspan></text>
+<text x="24" y="212" class="l" style="animation-delay:3.05s"><tspan fill="#4ade80">✔ github    </tspan><tspan fill="#e5e7eb">99 followers · 91 stars · 30 repos</tspan></text>
+<text x="24" y="237" class="l" style="animation-delay:3.50s"><tspan fill="#4ade80">✔ shipping  </tspan><tspan fill="#facc15">claude-platform-as-code</tspan></text>
+<text x="24" y="262" class="l" style="animation-delay:3.95s"><tspan fill="#4ade80">kaan@toronto:~$ </tspan><tspan fill="#e5e7eb">fleet ls</tspan></text>
+<text x="24" y="287" class="l" style="animation-delay:4.40s"><tspan fill="#e5e7eb">1 agents deployed by visitors</tspan><tspan fill="#94a3b8">  · last: @hkaanturgut (coder)</tspan></text>
+<rect x="24" y="304" width="14" height="14" rx="3" fill="#38bdf8" stroke="#334155" class="p" style="animation-delay:4.85s"/>
+<rect x="44" y="304" width="14" height="14" rx="3" fill="none" stroke="#334155" class="g" style="animation-delay:4.88s"/>
+<rect x="64" y="304" width="14" height="14" rx="3" fill="none" stroke="#334155" class="g" style="animation-delay:4.91s"/>
+<rect x="84" y="304" width="14" height="14" rx="3" fill="none" stroke="#334155" class="g" style="animation-delay:4.94s"/>
+<rect x="104" y="304" width="14" height="14" rx="3" fill="none" stroke="#334155" class="g" style="animation-delay:4.97s"/>
+<rect x="124" y="304" width="14" height="14" rx="3" fill="none" stroke="#334155" class="g" style="animation-delay:5.00s"/>
+<rect x="144" y="304" width="14" height="14" rx="3" fill="none" stroke="#334155" class="g" style="animation-delay:5.03s"/>
+<rect x="164" y="304" width="14" height="14" rx="3" fill="none" stroke="#334155" class="g" style="animation-delay:5.06s"/>
+<rect x="184" y="304" width="14" height="14" rx="3" fill="none" stroke="#334155" class="g" style="animation-delay:5.09s"/>
+<rect x="204" y="304" width="14" height="14" rx="3" fill="none" stroke="#334155" class="g" style="animation-delay:5.12s"/>
+<rect x="224" y="304" width="14" height="14" rx="3" fill="none" stroke="#334155" class="g" style="animation-delay:5.15s"/>
+<rect x="244" y="304" width="14" height="14" rx="3" fill="none" stroke="#334155" class="g" style="animation-delay:5.18s"/>
+<rect x="264" y="304" width="14" height="14" rx="3" fill="none" stroke="#334155" class="g" style="animation-delay:5.21s"/>
+<rect x="284" y="304" width="14" height="14" rx="3" fill="none" stroke="#334155" class="g" style="animation-delay:5.24s"/>
+<rect x="304" y="304" width="14" height="14" rx="3" fill="none" stroke="#334155" class="g" style="animation-delay:5.27s"/>
+<rect x="324" y="304" width="14" height="14" rx="3" fill="none" stroke="#334155" class="g" style="animation-delay:5.30s"/>
+<rect x="344" y="304" width="14" height="14" rx="3" fill="none" stroke="#334155" class="g" style="animation-delay:5.33s"/>
+<rect x="364" y="304" width="14" height="14" rx="3" fill="none" stroke="#334155" class="g" style="animation-delay:5.36s"/>
+<rect x="384" y="304" width="14" height="14" rx="3" fill="none" stroke="#334155" class="g" style="animation-delay:5.39s"/>
+<rect x="404" y="304" width="14" height="14" rx="3" fill="none" stroke="#334155" class="g" style="animation-delay:5.42s"/>
+<rect x="424" y="304" width="14" height="14" rx="3" fill="none" stroke="#334155" class="g" style="animation-delay:5.45s"/>
+<rect x="444" y="304" width="14" height="14" rx="3" fill="none" stroke="#334155" class="g" style="animation-delay:5.48s"/>
+<rect x="464" y="304" width="14" height="14" rx="3" fill="none" stroke="#334155" class="g" style="animation-delay:5.51s"/>
+<rect x="484" y="304" width="14" height="14" rx="3" fill="none" stroke="#334155" class="g" style="animation-delay:5.54s"/>
+<rect x="504" y="304" width="14" height="14" rx="3" fill="none" stroke="#334155" class="g" style="animation-delay:5.57s"/>
+<rect x="524" y="304" width="14" height="14" rx="3" fill="none" stroke="#334155" class="g" style="animation-delay:5.60s"/>
+<rect x="544" y="304" width="14" height="14" rx="3" fill="none" stroke="#334155" class="g" style="animation-delay:5.63s"/>
+<rect x="564" y="304" width="14" height="14" rx="3" fill="none" stroke="#334155" class="g" style="animation-delay:5.66s"/>
+<rect x="584" y="304" width="14" height="14" rx="3" fill="none" stroke="#334155" class="g" style="animation-delay:5.69s"/>
+<rect x="604" y="304" width="14" height="14" rx="3" fill="none" stroke="#334155" class="g" style="animation-delay:5.72s"/>
+<rect x="624" y="304" width="14" height="14" rx="3" fill="none" stroke="#334155" class="g" style="animation-delay:5.75s"/>
+<rect x="644" y="304" width="14" height="14" rx="3" fill="none" stroke="#334155" class="g" style="animation-delay:5.78s"/>
+<rect x="664" y="304" width="14" height="14" rx="3" fill="none" stroke="#334155" class="g" style="animation-delay:5.81s"/>
+<rect x="684" y="304" width="14" height="14" rx="3" fill="none" stroke="#334155" class="g" style="animation-delay:5.84s"/>
+<rect x="704" y="304" width="14" height="14" rx="3" fill="none" stroke="#334155" class="g" style="animation-delay:5.87s"/>
+<rect x="724" y="304" width="14" height="14" rx="3" fill="none" stroke="#334155" class="g" style="animation-delay:5.90s"/>
+<rect x="744" y="304" width="14" height="14" rx="3" fill="none" stroke="#334155" class="g" style="animation-delay:5.93s"/>
+<rect x="764" y="304" width="14" height="14" rx="3" fill="none" stroke="#334155" class="g" style="animation-delay:5.96s"/>
+<rect x="784" y="304" width="14" height="14" rx="3" fill="none" stroke="#334155" class="g" style="animation-delay:5.99s"/>
+<rect x="804" y="304" width="14" height="14" rx="3" fill="none" stroke="#334155" class="g" style="animation-delay:6.02s"/>
+<text x="24" y="348" class="l" style="animation-delay:6.25s"><tspan fill="#4ade80">kaan@toronto:~$ </tspan><tspan class="c" fill="#e5e7eb">█</tspan></text>
+</svg>
