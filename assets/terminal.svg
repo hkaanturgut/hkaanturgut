@@ -5,8 +5,8 @@
 <text x="24" y="137" class="l" style="animation-delay:1.70s"><tspan fill="#4ade80">✔ mission   </tspan><tspan fill="#e5e7eb">take AI from demo to production</tspan></text>
 <text x="24" y="162" class="l" style="animation-delay:2.15s"><tspan fill="#4ade80">✔ builds    </tspan><tspan fill="#e5e7eb">agents · MCP · Foundry · Claude · Copilot · Terraform</tspan></text>
 <text x="24" y="187" class="l" style="animation-delay:2.60s"><tspan fill="#4ade80">✔ stage     </tspan><tspan fill="#e5e7eb">25+ talks &amp; workshops · every session ships with code</tspan></text>
-<text x="24" y="212" class="l" style="animation-delay:3.05s"><tspan fill="#4ade80">✔ github    </tspan><tspan fill="#e5e7eb">98 followers · 91 stars · 30 repos</tspan></text>
-<text x="24" y="237" class="l" style="animation-delay:3.50s"><tspan fill="#4ade80">✔ shipping  </tspan><tspan fill="#facc15">claude-platform-as-code</tspan></text>
+<text x="24" y="212" class="l" style="animation-delay:3.05s"><tspan fill="#4ade80">✔ github    </tspan><tspan fill="#e5e7eb">98 followers · 91 stars · 31 repos</tspan></text>
+<text x="24" y="237" class="l" style="animation-delay:3.50s"><tspan fill="#4ade80">✔ shipping  </tspan><tspan fill="#facc15">azure-ai-gateway-in-practice</tspan></text>
 <text x="24" y="262" class="l" style="animation-delay:3.95s"><tspan fill="#4ade80">kaan@toronto:~$ </tspan><tspan fill="#e5e7eb">fleet ls</tspan></text>
 <text x="24" y="287" class="l" style="animation-delay:4.40s"><tspan fill="#e5e7eb">1 agents deployed by visitors</tspan><tspan fill="#94a3b8">  · last: @hkaanturgut (planner)</tspan></text>
 <rect x="24" y="304" width="14" height="14" rx="3" fill="#a78bfa" stroke="#334155" class="p" style="animation-delay:4.85s"/>
