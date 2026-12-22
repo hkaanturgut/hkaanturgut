@@ -75,7 +75,7 @@ All sessions: [hkaanturgut.com](https://hkaanturgut.com) · Book a talk or team 
 ## ✍️ Latest writing
 
 <!-- BLOG:START -->
-- [Agent teams on Azure: Azure AI Gateway, Microsoft Agensh and 1 agent vs 4](https://www.hkaanturgut.com/blog/azure-ai-gateway-in-practice/)
+- [Azure AI Gateway + Agensh: how many coding agents are worth it?](https://www.hkaanturgut.com/blog/azure-ai-gateway-in-practice/)
 - [Claude Platform as code: an enterprise pipeline with the Anthropic Terraform provider](https://www.hkaanturgut.com/blog/claude-platform-as-code-with-the-anthropic-terraform-provider/)
 - [Claude + Codex + Copilot Fixed a Production Bug at 3AM While I Slept | GitHub Agent HQ](https://www.hkaanturgut.com/blog/claude-codex-copilot-fixed-a-production-bug-at-3am-while-i-slept-github-agent-hq/)
 <!-- BLOG:END -->
